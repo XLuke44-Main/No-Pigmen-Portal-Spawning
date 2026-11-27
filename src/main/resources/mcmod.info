@@ -1,0 +1,18 @@
+[
+  {
+    "modid": "nopigmenportalspawning",
+    "name": "No Pigmen Portal Spawning",
+    "description": "Prevents Zombie Pigmen from spawning through Nether portals.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "https://github.com/XLuke44-Main/No-Pigmen-Portal-Spawning",
+    "updateUrl": "",
+    "authorList": [
+      "XLuke44"
+    ],
+    "credits": "",
+    "logoFile": "logo.png",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
